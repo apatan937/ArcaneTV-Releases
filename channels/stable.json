@@ -1,39 +1,39 @@
 {
     "schema":  1,
     "channel":  "stable",
-    "versionName":  "19.8",
-    "versionCode":  10573,
+    "versionName":  "19.9",
+    "versionCode":  10574,
     "publishedAt":  "2026-12-13",
-    "notes":  "ArcaneTV 19.8\n\n修复：直播切换源后，画面上一直显示加载失败\n修复：部分网盘剧集选集顺序错乱、自动下一集跳错\n修复：从观看历史续播时，弹幕显示成上一部影片的\n修复：部分 Python 插件站点首页空白、搜不到内容\n修复：部分 Python 插件站点详情和播放失败\n优化：插件站点很多时，全局搜索更快、占用内存更少",
+    "notes":  "ArcaneTV 19.9\n\n优化：搜索框和输入框换成统一的新样式\n修复：部分卡片和列表的圆角不协调\n修复：海报下方片名和年份间距过大\n优化：媒体库分类页去掉重复的分类名称\n优化：首页换上新的标志\n优化：站点检测状态点加上呼吸动画",
     "minSupportedCode":  0,
     "apks":  {
                  "arm32":  {
-                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v19.8/ArcaneTV-19.8-arm32.apk",
-                               "sha256":  "b810febe98823457158777eeaaa2c217bab7d602ebd2591816316387051f9b9a",
-                               "size":  77068820,
+                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v19.9/ArcaneTV-19.9-arm32.apk",
+                               "sha256":  "d5aa4f2c52cca4028b634592c1795ba02e05bbcae7a8e1b80e0687fee32376b5",
+                               "size":  77080720,
                                "dm":  {
                                           "p28":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v19.8/ArcaneTV-19.8-arm32-p28.dm",
-                                                      "sha256":  "5839c04a0a69170ef83b0d9e3dc3eb590d4ae8cf2ab7f5220d6426a738cdcc93"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v19.9/ArcaneTV-19.9-arm32-p28.dm",
+                                                      "sha256":  "a13ac0bc7bd6ad2a6d70e3206792b047d206d2c6113786dad9811466fc8c0d58"
                                                   },
                                           "p31":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v19.8/ArcaneTV-19.8-arm32-p31.dm",
-                                                      "sha256":  "f1138a43988471c25f25d0ece8b277deefc097c11f0b6f1e350e4c8935054a81"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v19.9/ArcaneTV-19.9-arm32-p31.dm",
+                                                      "sha256":  "8bcdbea9c4ad9fe2e8ba983e5d6311e901526c568f111ab26949d00193ca066a"
                                                   }
                                       }
                            },
                  "arm64":  {
-                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v19.8/ArcaneTV-19.8-arm64.apk",
-                               "sha256":  "e56f9e1446bae5dd8e131d282c4561cdebe82eb59530f4c4e4b9a73695f44691",
-                               "size":  79877024,
+                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v19.9/ArcaneTV-19.9-arm64.apk",
+                               "sha256":  "d159183ee477acb636ded9e4a53beed6f1eea590d0f79345466bae8e3086096a",
+                               "size":  79888876,
                                "dm":  {
                                           "p28":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v19.8/ArcaneTV-19.8-arm64-p28.dm",
-                                                      "sha256":  "5839c04a0a69170ef83b0d9e3dc3eb590d4ae8cf2ab7f5220d6426a738cdcc93"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v19.9/ArcaneTV-19.9-arm64-p28.dm",
+                                                      "sha256":  "a13ac0bc7bd6ad2a6d70e3206792b047d206d2c6113786dad9811466fc8c0d58"
                                                   },
                                           "p31":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v19.8/ArcaneTV-19.8-arm64-p31.dm",
-                                                      "sha256":  "f1138a43988471c25f25d0ece8b277deefc097c11f0b6f1e350e4c8935054a81"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v19.9/ArcaneTV-19.9-arm64-p31.dm",
+                                                      "sha256":  "8bcdbea9c4ad9fe2e8ba983e5d6311e901526c568f111ab26949d00193ca066a"
                                                   }
                                       }
                            }
