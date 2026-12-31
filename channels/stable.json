@@ -1,39 +1,39 @@
 {
     "schema":  1,
     "channel":  "stable",
-    "versionName":  "24.2",
-    "versionCode":  10617,
+    "versionName":  "24.3",
+    "versionCode":  10618,
     "publishedAt":  "2026-12-31",
-    "notes":  "ArcaneTV 24.2\r\n更新前请先备份：设置 › 手机与备份 › 备份与同步\r\n新增：2027 跨年开屏，更新后第一次打开播放一次。祝大家新年快乐\r\n新增：首页单排，左右换片、上下换分类，卡片样式可选平面、浮起\r\n新增：界面风格，可以一键选，也可以自己调整\r\n新增：家人功能，每人有自己的观看记录，头像支持图片、GIF 和 MP4\r\n新增：儿童锁可选「打开 App 要密码」\r\n新增：可以不使用主页，开机直接进直播、插件或媒体库\r\n新增：首页片单可以加豆瓣榜单（默认关闭）\r\n新增：默认倍速，在 设置 › 播放 里选\r\n新增：搜索和弹幕搜索可以用手机扫码打字\r\n优化：首页历史按确定键直接续播，长按或菜单键打开更多操作\r\n优化：弹幕搜索先选剧名，再选集数；集数多的剧可以分段选集\r\n优化：更多不规则的片名可以匹配到 TMDB\r\n修复：重新开机后个别设置丢失\r\n修复：预告片离开首页后还有声音\r\n说明：测试版用户更新后会回到正式版渠道",
+    "notes":  "ArcaneTV 24.3\n修复：预加载下一集时字幕消失，下一集也没有字幕\n修复：观看历史长按出菜单，松手就开始播放\n修复：清除数据后恢复备份，部分设置没有还原\n新增：备份包含所有设置，包括界面、遥控、播放、搜索、直播和导入的图标、字体\n新增：恢复备份页重新设计，可以一键全部恢复，也可以自己选\n新增：手机助手换新布局，分类和设置与电视一致，改了马上生效\n新增：手机助手可以搜影片，电视直接显示结果\n新增：字幕来源的密钥可以用手机扫码输入\n说明：请用这一版重新备份一次，旧备份里没有新增的设置",
     "minSupportedCode":  0,
     "apks":  {
                  "arm32":  {
-                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v24.2/ArcaneTV-24.2-arm32.apk",
-                               "sha256":  "082823a4520cc31753835c67fb023dc5149fe456cd410963bcacd07d093cbbf9",
-                               "size":  88567310,
+                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v24.3/ArcaneTV-24.3-arm32.apk",
+                               "sha256":  "477784ff169ed76acd12e68340906eb2258d1b9767342b10d8f667496291f54b",
+                               "size":  88610958,
                                "dm":  {
                                           "p28":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v24.2/ArcaneTV-24.2-arm32-p28.dm",
-                                                      "sha256":  "c44602848350d5304ed0e7e9f24cda2324160283d6e9b351c4f7c81039745c8c"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v24.3/ArcaneTV-24.3-arm32-p28.dm",
+                                                      "sha256":  "131c5b02240b19bb056aef56ad490a15fc3ae9766fe747eb463b07ac6d0cb9f1"
                                                   },
                                           "p31":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v24.2/ArcaneTV-24.2-arm32-p31.dm",
-                                                      "sha256":  "7a44748465cd9f751aebaedfb68fe726c8cd5822c93906fb78b4f6a2d4514974"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v24.3/ArcaneTV-24.3-arm32-p31.dm",
+                                                      "sha256":  "a8b75c3fefb918d5a1af3abb04193d4b59c4f3fd9ecef58e6008b13e143f7433"
                                                   }
                                       }
                            },
                  "arm64":  {
-                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v24.2/ArcaneTV-24.2-arm64.apk",
-                               "sha256":  "f0689c7d3fe2ad39d150c9ba3098e8a843e2d16b400db93b22f2765488488b3e",
-                               "size":  91375462,
+                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v24.3/ArcaneTV-24.3-arm64.apk",
+                               "sha256":  "c91ba6d4a6ee2427878a0da813e8ed4df8661573fe9b8606e6fd5ca7f4c7326c",
+                               "size":  91419018,
                                "dm":  {
                                           "p28":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v24.2/ArcaneTV-24.2-arm64-p28.dm",
-                                                      "sha256":  "c44602848350d5304ed0e7e9f24cda2324160283d6e9b351c4f7c81039745c8c"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v24.3/ArcaneTV-24.3-arm64-p28.dm",
+                                                      "sha256":  "131c5b02240b19bb056aef56ad490a15fc3ae9766fe747eb463b07ac6d0cb9f1"
                                                   },
                                           "p31":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v24.2/ArcaneTV-24.2-arm64-p31.dm",
-                                                      "sha256":  "7a44748465cd9f751aebaedfb68fe726c8cd5822c93906fb78b4f6a2d4514974"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v24.3/ArcaneTV-24.3-arm64-p31.dm",
+                                                      "sha256":  "a8b75c3fefb918d5a1af3abb04193d4b59c4f3fd9ecef58e6008b13e143f7433"
                                                   }
                                       }
                            }
